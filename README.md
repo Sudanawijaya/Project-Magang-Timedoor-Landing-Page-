@@ -1,3 +1,26 @@
+# Timedoor Academy
+
+Proyek halaman promosi kelas teknologi untuk anak. Halaman utama memuat testimoni orang tua dan jalur belajar. [Rute GET /](routes/web.php) menampilkan [templat landing](resources/views/landing.blade.php).
+
+## Menjalankan di komputer lokal
+
+Gunakan PHP 8.2 dengan ekstensi PDO SQLite, Composer, dan Laravel 12. Dari direktori proyek pada instalasi baru, jalankan perintah berikut di Bash.
+
+```bash
+composer install
+cp .env.example .env
+php artisan key:generate
+touch database/database.sqlite
+php artisan migrate
+php artisan serve
+```
+
+Konfigurasi contoh memakai SQLite untuk sesi. Jika sudah punya `.env`, pertahankan berkas dan kunci yang ada, lalu periksa tujuan database sebelum migrasi.
+
+Buka [halaman utama](http://127.0.0.1:8000/) dan cari bagian **What Parents Are Saying**. Jika halaman tampil tanpa gaya, periksa akses ke CDN Tailwind CSS dan Google Fonts yang dipanggil langsung oleh templat.
+
+---
+
 <p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
 
 <p align="center">
